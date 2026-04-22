@@ -1,0 +1,5 @@
+{
+  "name": "DeepMediScan",
+  "description": "Deep Learning-Based Pill Identifier and Age-Aware Dosage Guidance System using Gemini Vision.",
+  "requestFramePermissions": ["camera"]
+}
